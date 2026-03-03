@@ -1,0 +1,1 @@
+SELECT u.username, u.description, f.name as extn_name FROM users as u JOIN firefox_addons as f USING (uid) where u.type = 'local';

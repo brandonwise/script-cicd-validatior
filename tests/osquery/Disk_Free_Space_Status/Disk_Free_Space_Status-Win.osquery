@@ -1,0 +1,6 @@
+SELECT
+    device_id AS drive,
+    ROUND(free_space / (1024 * 1024 * 1024), 2) || ' GB' AS free_space,
+    ROUND((free_space  / size) * 100, 2) || '%' AS free_space_percentage
+FROM
+    logical_drives;

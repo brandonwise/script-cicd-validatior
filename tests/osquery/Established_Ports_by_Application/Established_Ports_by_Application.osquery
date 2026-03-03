@@ -1,0 +1,1 @@
+SELECT l.port, l.pid, p.name FROM listening_ports l JOIN processes p USING (pid);

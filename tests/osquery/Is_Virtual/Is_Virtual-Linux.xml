@@ -1,0 +1,14 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Is Virtual (Linux)</Name>
+	<Description><![CDATA[RReturns Yes or No to indicate whether the hardware is virtual.
+Echo: Yes]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Bash>Is_Virtual.sh</Bash>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

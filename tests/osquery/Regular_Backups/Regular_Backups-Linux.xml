@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>
+        Regular Backups (Linux)
+    </Name>
+    <Description>
+		<![CDATA[Verify whether backup service is active on endpoint]]>
+	</Description>
+    <Version>
+		1.0
+	</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <Script>
+            <Bash>Regular_Backups-Linux.sh</Bash>
+        </Script>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

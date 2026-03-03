@@ -1,0 +1,1 @@
+SELECT path FROM file WHERE directory = 'C:\Windows\Temp';

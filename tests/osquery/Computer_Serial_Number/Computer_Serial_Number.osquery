@@ -1,0 +1,1 @@
+Select hardware_serial from system_info;

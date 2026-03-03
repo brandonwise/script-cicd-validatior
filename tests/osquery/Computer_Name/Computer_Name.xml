@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="../../task.xsd">
+<Name>Computer Name</Name>
+<Description><![CDATA[identifying the specific machine, environment, or where the test is executed.E.g.computer_name = 	WINDOWS10]]></Description>
+<Version>1.0</Version>
+<Pack />
+<F4ITScript type="query">
+<OSQuery windows="true" linux="true" macOS="true">Computer_Name.osquery</OSQuery>
+</F4ITScript>
+<SourceScript type="query" />
+</Task>

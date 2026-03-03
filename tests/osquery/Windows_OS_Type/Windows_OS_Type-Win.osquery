@@ -1,0 +1,3 @@
+SELECT data AS product_name
+FROM registry
+WHERE key = 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion' AND name = 'ProductName';

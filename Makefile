@@ -30,3 +30,16 @@ lint-all:
 	-$(MAKE) lint-python
 	-$(MAKE) lint-powershell
 	-$(MAKE) lint-shell
+	-$(MAKE) lint-osquery
+
+# OSQuery validation: syntax and style
+lint-osquery:
+	@echo "========== OSQUERY: Syntax Check =========="
+	@for f in $(find tests/osquery -type f -name '*.osquery'); do \
+		echo "Checking $$f..."; \
+		osqueryi < "$$f" || echo "Syntax error in $$f"; \
+	done
+	@echo "========== OSQUERY: SQLFluff Lint =========="
+	pipenv run sqlfluff lint --dialect sqlite tests/osquery/ || true
+	@echo "========== OSQUERY: Custom Org Checks =========="
+	pipenv run python tests/osquery/osquery_custom_check.py tests/osquery/

@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>High Uptime</Name>
+	<Description><![CDATA[Indicates whether the client machine has been online for more than 30 days. Example: Less than 30 days]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">High_Uptime.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

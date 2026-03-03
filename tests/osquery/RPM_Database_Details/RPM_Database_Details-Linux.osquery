@@ -1,0 +1,1 @@
+SELECT 'Corrupted' AS key, CASE WHEN (SELECT COUNT(*) FROM rpm_packages WHERE name IS NULL) > 0 THEN 'Yes' ELSE 'No' END AS value;

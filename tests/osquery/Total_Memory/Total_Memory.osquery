@@ -1,0 +1,1 @@
+SELECT (physical_memory / (1024 * 1024)) || ' MB' AS physical_memory FROM system_info;

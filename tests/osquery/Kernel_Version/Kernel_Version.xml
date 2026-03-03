@@ -1,0 +1,14 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Kernel Version</Name>
+	<Description><![CDATA[Returns running kernel version on All Platforms.
+Example: Win : 10.0.19041.5369
+Linux :  4.18.0-553.36.1.el8_10.x86_64
+Mac : 24.2.0]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Kernel_Version.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

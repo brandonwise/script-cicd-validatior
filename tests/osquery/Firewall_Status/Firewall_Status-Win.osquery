@@ -1,0 +1,1 @@
+SELECT profile_domain, profile_private, profile_public FROM windows_firewall_rules;

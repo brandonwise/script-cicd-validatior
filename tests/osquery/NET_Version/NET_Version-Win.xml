@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		NET Version (Win)
+	</Name>
+	<Description>
+		<![CDATA[Returns the highest version number of all installed .NET.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">NET_Version-Win.osquery</OSQuery>
+               
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

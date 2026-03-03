@@ -1,0 +1,93 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Cloud Instance Provider</Name>
+	<Description>Returns the cloud provider currently running the instance on
+		AWS, Azure, or GCP.</Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Powershell><![CDATA[
+			# Function to check AWS
+	function Check-AWS {
+		try {
+			$response = Invoke-RestMethod -Uri "http://169.254.169.254/latest/meta-data/" -TimeoutSec 2
+			if ($response) {
+				Write-Output "AWS"
+				exit
+			}
+		} catch {
+			# Do nothing
+		}
+	}
+
+	# Function to check Azure
+	function Check-Azure {
+		try {
+			$response = Invoke-RestMethod -Uri "http://169.254.169.254/metadata/instance?api-version=2021-02-01" -Headers @{"Metadata"="true"} -TimeoutSec 2
+			if ($response) {
+				Write-Output "Azure"
+				exit
+			}
+		} catch {
+			# Do nothing
+		}
+	}
+
+	# Function to check GCP
+	function Check-GCP {
+		try {
+			$response = Invoke-RestMethod -Uri "http://metadata.google.internal/computeMetadata/v1/instance/" -Headers @{"Metadata-Flavor"="Google"} -TimeoutSec 2
+			if ($response) {
+				Write-Output "GCP"
+				exit
+			}
+		} catch {
+			# Do nothing
+		}
+	}
+
+	# Check each cloud provider
+	Check-AWS
+	Check-Azure
+	Check-GCP
+
+	Write-Output ""
+   ]]></Powershell>
+		<Bash linux="false" macOS="true"><![CDATA[
+	#!/bin/bash
+
+	# Function to check AWS
+	check_aws() {
+	  if curl -s --max-time 2 http://169.254.169.254/latest/meta-data/ >/dev/null; then
+		echo "AWS"
+		exit 0
+	  fi
+	}
+
+	# Function to check Azure
+	check_azure() {
+	  if curl -s --max-time 2 -H Metadata:true "http://169.254.169.254/metadata/instance?api-version=2021-02-01" >/dev/null; then
+		echo "Azure"
+		exit 0
+	  fi
+	}
+
+	# Function to check GCP
+	check_gcp() {
+	  if curl -s --max-time 2 -H "Metadata-Flavor: Google" "http://metadata.google.internal/computeMetadata/v1/instance/" >/dev/null; then
+		echo "GCP"
+		exit 0
+	  fi
+	}
+
+	# Check each cloud provider
+	check_aws
+	check_azure
+	check_gcp
+
+	echo ""
+   ]]></Bash>
+		<OSQuery windows="false" linux="true" macOS="false"><![CDATA[select printf('%d KB', cached / 1024) AS cached_memory from memory_info;]]></OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

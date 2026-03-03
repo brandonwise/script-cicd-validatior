@@ -1,0 +1,10 @@
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>SQL Product Version-Win</Name>
+	<Description><![CDATA[Product version from SQL Server on client machine]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">SQL_Product_Version-Win.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

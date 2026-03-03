@@ -1,0 +1,1 @@
+SELECT name, version FROM rpm_packages WHERE name LIKE '%chrome%' AND version IS NOT NULL;

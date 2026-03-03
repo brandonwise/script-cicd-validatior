@@ -1,0 +1,1 @@
+SELECT name, version FROM programs WHERE name LIKE '%Microsoft SQL Server%' AND version != '';

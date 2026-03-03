@@ -1,0 +1,1 @@
+SELECT availability_zone from (SELECT availability_zone FROM ec2_instance_metadata UNION ALL SELECT zone as availability_zone FROM azure_instance_metadata) tmp where trim(tmp.availability_zone) !='';

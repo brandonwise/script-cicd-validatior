@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Is Laptop-Linux-Mac</Name>
+	<Description><![CDATA[Returns True if the chassis type is a laptop or similar
+		portable device, False otherwise.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+		    <Powershell>Is_Laptop.ps1</Powershell>
+			<Bash>Is_Laptop.sh</Bash>
+			<Zsh>Is_Laptop.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

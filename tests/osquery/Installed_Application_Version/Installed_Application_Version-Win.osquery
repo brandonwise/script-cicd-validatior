@@ -1,0 +1,4 @@
+SELECT name, version 
+FROM programs 
+WHERE name LIKE '%Chrome%' 
+AND CAST(SUBSTR(version, 1, INSTR(version, '.') - 1) AS INTEGER) BETWEEN 120 AND 132;

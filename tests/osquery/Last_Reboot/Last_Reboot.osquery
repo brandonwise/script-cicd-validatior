@@ -1,0 +1,1 @@
+SELECT datetime((SELECT unix_time FROM time) - total_seconds, 'unixepoch') AS last_reboot_time FROM uptime;

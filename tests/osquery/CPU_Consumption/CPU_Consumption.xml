@@ -1,0 +1,23 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		CPU Consumption
+	</Name>
+	<Description>
+		<![CDATA[Current total CPU consumption in %. Example: CPU consumption|3.3%]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>CPU Consumption.ps1</Powershell>
+				
+			<Bash>CPU Consumption.sh</Bash>
+							
+			<Zsh>CPU Consumption.zsh</Zsh>
+							
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

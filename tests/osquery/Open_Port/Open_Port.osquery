@@ -1,0 +1,1 @@
+SELECT address, port FROM listening_ports;

@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>High CPU Consumption</Name>
+	<Description><![CDATA[Indicates whether the client machine is currently experiencing high utilization of its CPU.
+Example:Under threshold. Current CPU usage: 20%]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>High_CPU_Consumption-Win.ps1</Powershell>
+			<Bash>High_CPU_Consumption-Linux.sh</Bash>
+			<Zsh>High_CPU_Consumption-Mac.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

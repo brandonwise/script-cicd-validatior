@@ -1,0 +1,1 @@
+SELECT interface AS adapter_name, mac, type AS interface_type, mtu, metric, (link_speed / 1000) || ' Mbps' AS link_speed FROM interface_details;

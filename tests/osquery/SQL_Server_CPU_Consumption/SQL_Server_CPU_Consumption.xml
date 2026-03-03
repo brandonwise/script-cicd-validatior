@@ -1,0 +1,25 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		SQL Product Level
+	</Name>
+	<Description>
+		<![CDATA[Product level for SQL Server on client machine.
+Example: SP4]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>SQL_Product_Level.ps1</Powershell>
+				
+			<Bash>SQL_Product_Level.sh</Bash>
+				
+			
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

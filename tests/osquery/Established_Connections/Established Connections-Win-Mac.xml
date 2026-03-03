@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Established Connections</Name>
+	<Description><![CDATA[Any established connections currently being made. This multi-column Sensor displays the process responsible for the connection, the display name of the process (if available), and the target IP Address and port. Processes and IP ranges can be excluded in the Sensor definition. Example: chrome.exe | Google Chrome | 173.194.79.99:80]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="true">Established Connections-Win-Mac.osquery</OSQuery>
+		</F4ITScript>
+	<SourceScript type="query" />
+</Task>

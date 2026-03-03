@@ -1,0 +1,1 @@
+SELECT uid, username FROM users WHERE uid IN (SELECT DISTINCT uid FROM processes);

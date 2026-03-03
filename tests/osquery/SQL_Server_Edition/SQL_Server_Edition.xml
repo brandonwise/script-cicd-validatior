@@ -1,0 +1,25 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		SQL Server Edition
+	</Name>
+	<Description>
+		<![CDATA[Returns the Edition of SQL Server installed on the client machine if it exists.
+Example: Enterprise Edition (64-bit)]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>SQL_Server_Edition.ps1</Powershell>
+				
+			<Bash>SQL_Server_Edition.sh</Bash>
+				
+			
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

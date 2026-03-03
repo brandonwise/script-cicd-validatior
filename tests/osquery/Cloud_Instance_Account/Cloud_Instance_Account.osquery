@@ -1,0 +1,1 @@
+SELECT account_id AS account_info, 'AWS' AS cloud_provider FROM ec2_instance_metadata WHERE account_id IS NOT NULL AND account_id <> '' UNION SELECT subscription_id AS account_info, 'Azure' AS cloud_provider FROM azure_instance_metadata WHERE subscription_id IS NOT NULL AND subscription_id <> '';

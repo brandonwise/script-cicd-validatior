@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Stopped Service-Linux</Name>
+    <Description><![CDATA[Returns a list of all services currently stopped on the client machine.
+Example: DHCP Client]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="false" macOS="false">Stopped_Service-Linux.xml</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

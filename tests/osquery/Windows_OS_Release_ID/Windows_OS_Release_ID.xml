@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Windows OS Release ID
+	</Name>
+	<Description>
+		<![CDATA[Returns the Windows OS Release ID.]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Windows_OS_Release_ID.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

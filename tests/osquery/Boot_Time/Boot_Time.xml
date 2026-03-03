@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Boot Time</Name>
+	<Description><![CDATA[The amount of time, in seconds, that the last boot of this machine took.
+		Example: 100]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Boot Time.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

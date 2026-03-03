@@ -1,0 +1,15 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+
+[dev-packages]
+ruff = "*"
+pylint = "*"
+bandit = "*"
+sqlfluff = "*"
+
+[packages]
+# (No runtime packages required for validation only)
+
+[requires]
+python_version = "3.11"

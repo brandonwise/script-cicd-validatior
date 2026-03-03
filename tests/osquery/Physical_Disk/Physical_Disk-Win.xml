@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Physical Disk(Win)</Name>
+	<Description><![CDATA[Physical disks installed on the endpoint and their type
+        Example:  Example: Drive #0|PC1\\.\PHYSICALDRIVE0|S91NFAED132527|SAMSUNG|SAMSUNG MZMPC128HBFU-000MV|Disk|IDE|128034708480]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">Physical_Disk-Win.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

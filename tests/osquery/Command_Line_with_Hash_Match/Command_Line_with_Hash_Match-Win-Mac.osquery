@@ -1,0 +1,1 @@
+SELECT distinct processes.name AS process, processes.cmdline AS command_line_arguments, processes.path FROM processes, hash where processes.path = hash.path AND hash.sha256 = '2b105fb153b1bcd619b95028612b3a93c60b953eef6837d3bb0099e4207aaf6b';

@@ -1,0 +1,18 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Run Keys
+	</Name>
+	<Description>
+		<![CDATA[Returns the run keys that define which programs will be started when a user logs in.
+		Example: System|GlobalProtect|"C:\Program Files\Palo Alto Networks\GlobalProtect\PanGPA.exe"]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Run_Keys.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

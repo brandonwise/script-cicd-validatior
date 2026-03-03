@@ -1,0 +1,1 @@
+SELECT device_id,ROUND((size *1.0) / 1024 / 1024 / 1024,2) AS total_space_GB, ROUND((free_space *1.0) / 1024 / 1024 / 1024,2) AS free_space_GB FROM logical_drives WHERE free_space < 2048 * 1024 * 1024;

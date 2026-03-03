@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>DNS Server (Linux-Mac)</Name>
+	<Description><![CDATA[Addresses of any configured DNS servers for active network adapters. Example: 192.168.1.1, 8.8.8.8]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="true">DNS_Server-Linux-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

@@ -1,0 +1,1 @@
+SELECT instance_id AS instance_id FROM ec2_instance_metadata UNION ALL SELECT vm_id AS instance_id FROM azure_instance_metadata UNION ALL SELECT instance_id AS instance_id FROM ycloud_instance_metadata;

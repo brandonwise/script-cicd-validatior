@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Low Disk Space-Win</Name>
+	<Description><![CDATA[Returns disk drives which have less than 2 gigabytes free. Example: C:]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">Low_Disk_Space-Win.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

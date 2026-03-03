@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Installed Applications (Linux)</Name>
+	<Description><![CDATA[List of applications and application versions on the client.
+		The list includes symlinked applications from guest OSes if the client
+		has Parallels installed.
+		Example: Mozilla Firefox | 16.0.1.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false"
+			linux="true" macOS="false">Installed_Applications-Linux.sh</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

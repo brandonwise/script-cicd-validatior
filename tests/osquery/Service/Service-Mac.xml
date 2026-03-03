@@ -1,0 +1,13 @@
+
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Service (Mac)</Name>
+	<Description><![CDATA[Will output "Windows Server" or "Windows Workstation" depending on the OS type.
+Example: Windows Server]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">Service-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

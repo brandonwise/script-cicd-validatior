@@ -1,0 +1,14 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Operating System Full Build Number-Win</Name>
+	<Description><![CDATA[Returns the Build Number, and UBR.
+Example: 14393.576]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Operating_System_Full_Build_Number-Win.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

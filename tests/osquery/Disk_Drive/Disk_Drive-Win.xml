@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Disk Drives-Win</Name>
+    <Description><![CDATA[Descriptions of any installed disk drives, including external or USB drives.
+Example: ST3808110AS ATA Device]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="false" macOS="false">Disk_Drive-Win.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>
+ 

@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Load Average (Linux-Mac)</Name>
+	<Description><![CDATA[Returns the average CPU load on a Mac or Linux system 
+Example: period|average]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="true">Load_Average-Linux-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>	

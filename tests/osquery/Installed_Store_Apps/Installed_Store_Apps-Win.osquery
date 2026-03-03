@@ -1,0 +1,3 @@
+SELECT name, version 
+FROM programs 
+WHERE name LIKE '%Microsoft%' OR name LIKE '%Store%' ;

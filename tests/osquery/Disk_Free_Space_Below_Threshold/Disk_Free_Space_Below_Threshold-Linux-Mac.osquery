@@ -1,0 +1,1 @@
+SELECT path, ROUND((blocks * 1024.0) / 1024 / 1024 / 1024, 2) AS total_space_GB, ROUND((blocks_free * 1024.0) / 1024 / 1024 / 1024,2) AS free_space_GB FROM mounts WHERE (blocks_free * 1024) < 2048 * 1024 * 1024 and device NOT LIKE '/dev/loop%';

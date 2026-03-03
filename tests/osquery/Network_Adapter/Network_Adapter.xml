@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Network Adapter </Name>
+	<Description><![CDATA[Returns a list of network adapter addresses. Example: 192.168.0.1|01-0C-03-4D-25-D8]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Network_Adapter.ps1</Powershell>
+				
+			<Bash>Network_Adapter.sh</Bash>
+				
+			<Zsh>Network_Adapter.zsh</Zsh>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

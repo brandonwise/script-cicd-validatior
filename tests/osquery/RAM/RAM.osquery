@@ -1,0 +1,1 @@
+SELECT CONCAT(ROUND(((physical_memory * 1.0) / 1024 / 1024), 2), ' MB') AS total_mb FROM system_info;

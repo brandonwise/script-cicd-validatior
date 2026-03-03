@@ -1,0 +1,1 @@
+SELECT cpu_type, cpu_brand FROM system_info;

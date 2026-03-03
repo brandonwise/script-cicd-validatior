@@ -1,0 +1,21 @@
+SELECT 
+    hostname, 
+    CASE
+        WHEN hardware_model LIKE '%Virtual%' 
+            OR hardware_vendor LIKE '%VMware%' 
+            OR hardware_vendor LIKE '%VirtualBox%' 
+            OR hardware_model LIKE '%Hyper-V%' 
+            OR hardware_vendor LIKE '%Microsoft%' 
+            OR hardware_model LIKE '%Windows%' 
+            OR hardware_model LIKE '%Server%' 
+            OR hardware_vendor LIKE '%Windows%' 
+            OR hardware_model LIKE '%KVM%' 
+            OR hardware_model LIKE '%QEMU%' 
+            OR hardware_model LIKE '%Xen%' 
+            OR hardware_model LIKE '%Parallels%' 
+            OR hardware_model LIKE '%Citrix%' 
+            OR hardware_model LIKE '%HVM domU%' 
+            OR hardware_vendor LIKE '%HVM domU%' THEN 'Yes'
+        ELSE 'No'
+    END AS is_virtual
+FROM system_info;

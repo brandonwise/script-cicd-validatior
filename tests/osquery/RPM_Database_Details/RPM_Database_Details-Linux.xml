@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>RPM Database Details (Linux)</Name>
+	<Description><![CDATA[Returns data about a Linux machine's RPM database in key/value format.
+Example: Corrupted|No]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="false">RPM_Database_Details-Linux.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

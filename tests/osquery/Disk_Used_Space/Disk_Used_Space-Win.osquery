@@ -1,0 +1,1 @@
+SELECT device_id, (size - free_space) / (1024 * 1024 * 1024) AS used_space_gb FROM logical_drives;

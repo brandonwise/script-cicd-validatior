@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>AutoRun Program Details (Win)</Name>
+	<Description><![CDATA[Retrieves information about the Autorun applications found in the Windows Registry. Note: This sensor uses cached data; this cached data can be regenerated with the "Incident Respose - Gather Autorun Details" package. ]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">AutoRun_Program_Details-Win.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

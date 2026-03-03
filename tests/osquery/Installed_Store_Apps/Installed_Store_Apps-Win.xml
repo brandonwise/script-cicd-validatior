@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Installed Store Apps-Win</Name>
+	<Description><![CDATA[Returns the Application name and Version for native OS App Stores. On Windows, OS 8+ and Server 2012 R2+]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">Installed_Store_Apps-Win.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

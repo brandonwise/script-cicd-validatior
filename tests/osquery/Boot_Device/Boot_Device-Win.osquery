@@ -1,0 +1,1 @@
+select device_id from logical_drives where boot_partition = 1;

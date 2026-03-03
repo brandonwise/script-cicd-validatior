@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		PowerShell Version
+	</Name>
+	<Description>
+		<![CDATA[Returns the version(s) of PowerShell installed on a system. Example: Windows & Mac = 2.0, Linux : PowerShell 2.0]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>PowerShell_Version.ps1</Powershell>
+				
+			<Bash>PowerShell_Version.sh</Bash>
+				
+			<Zsh>PowerShell_Version.zsh</Zsh>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

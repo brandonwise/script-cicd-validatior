@@ -1,0 +1,1 @@
+SELECT path, ROUND((blocks * blocks_size * 1.0)/1024/1024/1024,2) || ' GB' as total_size FROM mounts WHERE path = '/';

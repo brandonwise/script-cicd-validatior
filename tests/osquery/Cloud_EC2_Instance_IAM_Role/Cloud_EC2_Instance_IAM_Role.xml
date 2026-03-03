@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Cloud EC2 Instance IAM Role</Name>
+	<Description><![CDATA[Returns the IAM Role information for the instance in AWS.]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Cloud_EC2_Instance_IAM_Role.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

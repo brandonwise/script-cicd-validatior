@@ -1,0 +1,1 @@
+SELECT name AS process_name, pid, resident_size AS memory_usage, path AS executable_path, cmdline AS command_line FROM processes WHERE name LIKE '%sqlservr%';

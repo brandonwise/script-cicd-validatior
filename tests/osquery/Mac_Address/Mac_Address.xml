@@ -1,0 +1,14 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Mac Address</Name>
+	<Description>
+		<![CDATA[Returns MAC addresses for all IP enabled network connections.
+        Example:00:0C:29:68:6A:D8]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">Mac_Address.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+	</Task>

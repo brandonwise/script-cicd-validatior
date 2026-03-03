@@ -1,0 +1,3 @@
+SELECT COUNT(*) AS crash_count FROM file WHERE path LIKE '/var/crash/%' AND mtime >= strftime('%s', 'now', '-7 days');
+
+				

@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>CPU Cache Size</Name>
+	<Description><![CDATA[CPU cache size in KB]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>CPU_Cache_Size.ps1</Powershell>
+			<Bash>CPU_Cache_Size.sh</Bash>
+			<Zsh>CPU_Cache_Size.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

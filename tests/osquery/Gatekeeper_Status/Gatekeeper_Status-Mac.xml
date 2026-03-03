@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Gatekeeper Status-Mac</Name>
+	<Description><![CDATA[Return if Gatekeeper on MacOS is Enabled, Disabled or Unknown.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">Gatekeeper_Status-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

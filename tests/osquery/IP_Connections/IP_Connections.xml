@@ -1,0 +1,18 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		IP Connections
+	</Name>
+	<Description>
+		<![CDATA[Returns the protocol, local address / port, process name, application name, remote port, and connection state for all active IP connections on an endpoint.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		
+                <OSQuery windows="true" linux="true" macOS="true">IP_Connections.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
+

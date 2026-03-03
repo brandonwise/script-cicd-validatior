@@ -1,0 +1,1 @@
+SELECT u.username, f.name AS extn_name, f.description AS extn_description FROM users u, firefox_addons f, os_version osv WHERE u.uid = f.uid AND ((osv.platform IN ('rhel', 'ubuntu', 'amzn') AND u.uid BETWEEN 1000 AND 65533) OR (osv.platform = 'darwin' AND u.uid BETWEEN 501 AND 999) OR (osv.platform = 'windows' AND u.type = 'local'));

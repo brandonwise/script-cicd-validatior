@@ -1,0 +1,21 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Registry Key Subkeys
+	</Name>
+	<Description>
+		<![CDATA[Returns all subkeys of a supplied key. If HKEY_USERS is the given hive, it will loop through each logged in user's registry hive and attempt to output the user's name. HKEY_CURRENT_USER will also loop through all logged in user hives. HKLM, HKU, and HKCU are valid shorthand.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Registry_Key_Subkeys.ps1</Powershell>
+			
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

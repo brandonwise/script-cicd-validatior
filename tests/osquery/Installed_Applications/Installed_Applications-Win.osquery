@@ -1,0 +1,3 @@
+SELECT name, version, COUNT(*) AS installation_count 
+FROM programs 
+GROUP BY name, version;

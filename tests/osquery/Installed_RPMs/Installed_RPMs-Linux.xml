@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Installed RPMs (Linux)</Name>
+	<Description><![CDATA[Returns a list of installed RPMs by name on Linux systems. Example: glibc-2.5-12]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="false">Installed_RPMs-Linux.sh</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Command Line of Process</Name>
+	<Description><![CDATA[Returns the command line of any process by process name. Parameter is a regex of the process name.Example - svchost.exe | C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup -s]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Command_Line_of_Process.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

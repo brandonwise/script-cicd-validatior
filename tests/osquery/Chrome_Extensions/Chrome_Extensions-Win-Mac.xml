@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Chrome Extensions</Name>
+	<Description><![CDATA[Returns installed Extensions based on an enumeration of each users profile. Only searches local profiles.
+	To search for specific extension please replace the NULL in query with actual identifier string. 
+	Example of change in WHERE clause  :  f.identifier =IFNULL('ghbmnnjooekpmoecnnnilnnbdlolhkhi',f.identifier)]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="true">Chrome_Extensions.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

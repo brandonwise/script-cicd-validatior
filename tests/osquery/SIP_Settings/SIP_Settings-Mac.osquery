@@ -1,0 +1,14 @@
+SELECT 
+		CASE 
+			WHEN COUNT(*) = SUM(enabled) THEN 'System Integrity Protection status: enabled'
+			ELSE NULL
+		END AS sip_status
+	FROM 
+		sip_config
+	UNION ALL
+	SELECT 
+		config_flag || ': ' || CASE WHEN enabled = 1 THEN 'enabled' ELSE 'disabled' END AS sip_status
+	FROM 
+		sip_config
+	WHERE 
+		(SELECT COUNT(*) <> SUM(enabled) FROM sip_config);

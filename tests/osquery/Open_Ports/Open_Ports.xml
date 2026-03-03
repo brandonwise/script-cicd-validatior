@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Open Ports</Name>
+    <Description><![CDATA[Returns the top 1000 (according to Nmap) open tcp ports. Example: 135,443,445,902,912,1536,1537,1538,1539,1566]]></Description>
+    <Version>1.0</Version>
+   <Pack />   
+   <F4ITScript type="query">
+	<OSQuery windows="true" linux="true" macOS="true">Open_Ports.osquery</OSQuery>
+   </F4ITScript>
+   <SourceScript type="query" />
+</Task>

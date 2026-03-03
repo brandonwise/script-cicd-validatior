@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Running Applications</Name>
+	<Description><![CDATA[Provides a list of applications that are running at the present time on the client machine.
+Example: Google Chrome | 23.0.1271.64.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Running_Applications.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

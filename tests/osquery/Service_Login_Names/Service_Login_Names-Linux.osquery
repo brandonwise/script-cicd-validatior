@@ -1,0 +1,1 @@
+SELECT id, user  FROM systemd_units WHERE user IS NOT NULL AND user NOT LIKE '%LocalSystem%' AND user NOT LIKE '%LocalService%' AND user NOT LIKE '%NetworkService%';

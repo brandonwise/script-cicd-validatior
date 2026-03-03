@@ -1,0 +1,1 @@
+SELECT name, resident_size / (1024 * 1024) AS memory_used_mb FROM processes ORDER BY resident_size DESC LIMIT 5;

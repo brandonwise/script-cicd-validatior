@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>IP_Address-Linux</Name>
+    <Description><![CDATA[Current IP Addresses of client machine and list machines with multiple IPs in the same row or next to each other.
+Example: fe80::7b38:5b27:9c3f:bb65,172.24.16.1]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="false" linux="true" macOS="false">IP_Address-Linux.sh</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

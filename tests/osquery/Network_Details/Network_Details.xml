@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Network Details</Name>
+    <Description><![CDATA[Enumerates verbose network connection details.
+Example: interface|mac|type|mtu|metric|address|subnet_mask|broadcast]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="true" macOS="true">Network_Details.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

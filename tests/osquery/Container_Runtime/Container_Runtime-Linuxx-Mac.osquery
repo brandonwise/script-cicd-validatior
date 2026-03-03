@@ -1,0 +1,1 @@
+SELECT containers_running FROM docker_info;

@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS lock_file_count FROM file WHERE path LIKE '/var/lib/rpm/%' AND (filename LIKE '%.lock%' OR filename LIKE '%__db%');

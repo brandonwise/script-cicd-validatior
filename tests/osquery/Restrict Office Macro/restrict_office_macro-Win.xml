@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Restrict_Office_Macro-Win
+	</Name>
+	<Description>
+		<![CDATA[Check if Office Macro settings are restricted]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>restrict_office_macro-Win.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

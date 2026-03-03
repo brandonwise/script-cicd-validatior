@@ -1,0 +1,158 @@
+[WARN] tests/osquery/Running_Service/Running_Service-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT label AS name FROM launchd WHERE EXISTS (SELECT 1 FROM processes WHERE processes.name = launchd.label);
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Command_Line_of_Process/Command_Line_of_Process.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, cmdline FROM processes WHERE name LIKE '%svchost%' OR name LIKE '%kblockd%' OR name LIKE '%sssd%' OR name LIKE '%backupd%';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/User_Accounts/User_Accounts-Linux.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT username FROM users WHERE uid >= 1000 AND uid < 65534;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/User_Accounts/User_Accounts-Mac.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT username FROM users WHERE uid >= 501 AND uid < 1000;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/User_Accounts/User_Accounts-Win.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT username FROM users WHERE type = 'local';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Running_Process_Memory_Usage/Running_Process_Memory_Usage.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name AS exe_name, ROUND(resident_size / 1048576.0, 2) || ' MB' AS memory_usage FROM processes WHERE resident_size > 0 ORDER BY resident_size DESC;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Firefox_Extensions/Firefox_Extensions-Linux.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT u.username, f.name AS extn_name, f.description AS extn_description FROM users u, firefox_addons f, os_version osv WHERE u.uid = f.uid AND ((osv.platform IN ('rhel', 'ubuntu', 'amzn') AND u.uid BETWEEN 1000 AND 65533) OR (osv.platform = 'darwin' AND u.uid BETWEEN 501 AND 999) OR (osv.platform = 'windows' AND u.type = 'local'));
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Firefox_Extensions/Firefox_Extensions-Win-Mac.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT u.username,  f.name as extn_name,f.description as extn_description FROM users u, firefox_addons f, os_version osv where u.uid=f.uid AND CASE WHEN ((osv.platform = 'rhel' or osv.platform = 'ubuntu' or osv.platform = 'amzn') AND u.uid >=1000 and u.uid <65534 ) THEN 'local' WHEN (osv.platform = 'darwin' AND u.uid >=501 and u.uid <1000 ) THEN 'local' WHEN osv.platform = 'windows' THEN u.type ELSE 'NONLOCAL' END = 'local';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Service_Details/Service_Details-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT 
+	  label AS service_name, 
+	  program_arguments AS display_name, 
+	  (CASE WHEN EXISTS (SELECT 1 FROM processes WHERE processes.name = label) THEN 'running' ELSE 'stopped' END) AS running_status, 
+	  (CASE WHEN run_at_load = 1 THEN 'auto' ELSE 'manual' END) AS startup_mode 
+	FROM 
+	  launchd;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Chrome_Extensions/Chrome_Extensions-Win-Mac.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT u.username, f.profile, f.name as extn_name, f.identifier, f.description as extn_description FROM users u, chrome_extensions f, os_version osv WHERE u.uid = f.uid AND f.browser_type = 'chrome' AND CASE WHEN (osv.platform = 'darwin' AND u.uid >= 501 AND u.uid < 1000 ) THEN 'local' WHEN osv.platform = 'windows' THEN u.type ELSE 'NONLOCAL' END = 'local' AND f.identifier =IFNULL(NULL,f.identifier);
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Container_PID_Count/Container_PID_Count-Linux-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT COUNT(processes.pid) AS number_of_pids FROM processes JOIN docker_containers ON processes.pid = docker_containers.pid WHERE docker_containers.state = 'running';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Listen_Ports/Listen_Ports-Win-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT processes.name AS exe_name, listening_ports.port AS port FROM processes JOIN listening_ports ON processes.pid = listening_ports.pid;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/High_Memory_Processes/High_Memory_Processes.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, resident_size / (1024 * 1024) AS memory_used_mb FROM processes ORDER BY resident_size DESC LIMIT 5;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Running_Applications/Running_Applications.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, gid FROM processes;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Logon_Security_Event_Log_Search/Logon_Security_Event_Log_Search-Win.osquery: Use of SELECT * is permitted in this project, but be aware it exposes all columns. This may include sensitive data, and queries may break if schemas change. Consider specifying only needed columns when possible.
+  - Query: select * from logon_sessions;
+  - Why review? SELECT * exposes all columns, which may include sensitive or unnecessary data. It can also make queries fragile if table schemas change.
+  - Note: SELECT * is permitted in this project, but consider specifying only columns you need for clarity and safety.
+[WARN] tests/osquery/Logon_Security_Event_Log_Search/Logon_Security_Event_Log_Search-Mac.osquery: Use of SELECT * is permitted in this project, but be aware it exposes all columns. This may include sensitive data, and queries may break if schemas change. Consider specifying only needed columns when possible.
+  - Query: select * from last where type_name = 'user-process';
+  - Why review? SELECT * exposes all columns, which may include sensitive or unnecessary data. It can also make queries fragile if table schemas change.
+  - Note: SELECT * is permitted in this project, but consider specifying only columns you need for clarity and safety.
+[WARN] tests/osquery/Firefox_Extensions_Summary/Firefox_Extensions_Summary-Win.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT u.username, u.description, f.name as extn_name FROM users as u JOIN firefox_addons as f USING (uid) where u.type = 'local';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Firefox_Extensions_Summary/Firefox_Extensions_Summary-Mac.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT u.username, u.description, f.name as extn_name FROM users as u JOIN firefox_addons as f USING (uid) where u.uid >= 501 AND u.uid < 1000;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Firefox_Extensions_Summary/Firefox_Extensions_Summary-Linux.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT users.username,  firefox_addons.name AS extn_name,firefox_addons.description AS extn_description FROM users, firefox_addons, os_version WHERE users.uid = firefox_addons.uid AND ((os_version.platform IN ('rhel', 'ubuntu', 'amzn') AND users.uid >= 1000 AND users.uid < 65534) OR (os_version.platform = 'darwin' AND users.uid >= 501 AND users.uid < 1000) OR (os_version.platform = 'windows' AND users.type = 'local'));
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Command_Line_with_Hash_Match/Command_Line_with_Hash_Match-Win-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT distinct processes.name AS process, processes.cmdline AS command_line_arguments, processes.path FROM processes, hash where processes.path = hash.path AND hash.sha256 = '2b105fb153b1bcd619b95028612b3a93c60b953eef6837d3bb0099e4207aaf6b';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/CPU_by_process/CPU_by_Process.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, (user_time + system_time) AS cpu_time FROM processes;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Regular_Backups/Regular_Backups-Win.osquery: Use of SELECT * is permitted in this project, but be aware it exposes all columns. This may include sensitive data, and queries may break if schemas change. Consider specifying only needed columns when possible.
+  - Query: SELECT 
+   CASE 
+       WHEN s.name IS NULL THEN 'NOT Installed'
+       WHEN s.status != 'RUNNING' THEN 'Service Stopped'
+       ELSE 'Service Running'
+    END AS health_status
+FROM 
+     (SELECT * FROM services WHERE name = 'wbengine') AS s
+LEFT JOIN 
+     (SELECT * FROM processes WHERE name = 'wbengine') AS p
+ON s.pid = p.pid;
+  - Why review? SELECT * exposes all columns, which may include sensitive or unnecessary data. It can also make queries fragile if table schemas change.
+  - Note: SELECT * is permitted in this project, but consider specifying only columns you need for clarity and safety.
+[WARN] tests/osquery/Regular_Backups/Regular_Backups-Win.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT 
+   CASE 
+       WHEN s.name IS NULL THEN 'NOT Installed'
+       WHEN s.status != 'RUNNING' THEN 'Service Stopped'
+       ELSE 'Service Running'
+    END AS health_status
+FROM 
+     (SELECT * FROM services WHERE name = 'wbengine') AS s
+LEFT JOIN 
+     (SELECT * FROM processes WHERE name = 'wbengine') AS p
+ON s.pid = p.pid;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/High_CPU_Processes/High_CPU_Processes.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, user_time + system_time as cpu_time FROM processes where user_time + system_time >0  order by user_time + system_time limit 5;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/SQL Server Memory/SQL_Server_Memory-Win-Linux.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name AS process_name, pid, resident_size AS memory_usage, path AS executable_path, cmdline AS command_line FROM processes WHERE name LIKE '%sqlservr%';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Child_Processes/Child_Processes-Linux.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT p.name, p.pid FROM processes AS p JOIN processes AS parent ON p.parent = parent.pid WHERE parent.name IN ('sshd', 'apache2', 'nginx');
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Child_Processes/Child_Processes-Win-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT p.pid AS parent_pid, p.name AS parent_name,c.pid AS child_pid, c.name AS child_name FROM processes p, processes c WHERE p.pid = c.parent and LOWER(p.name) like '%edge%' order by p.pid;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Logged_In_Users/Logged_In_Users-Linux.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT uid, username FROM users WHERE uid IN (SELECT DISTINCT uid FROM processes);
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Logged_In_Users/Logged_In_Users-Linux.osquery: Usage of table 'users' should be reviewed.
+  - Query: SELECT uid, username FROM users WHERE uid IN (SELECT DISTINCT uid FROM processes);
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Running_Processes/Running_Processes.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name FROM processes;
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Stopped_Service_Short_Name/Stopped_Service_Short_Name-Mac.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT label AS name FROM launchd WHERE NOT EXISTS (SELECT 1 FROM processes WHERE processes.name = launchd.label);
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/SQL Server CPU Consumption/SQL_Server_CPU_Consumption.osquery: Usage of table 'processes' should be reviewed.
+  - Query: SELECT name, ROUND((user_time + system_time) * 100.0 / (SELECT SUM(user_time + system_time) FROM processes), 2) as cons FROM processes WHERE name = 'sqlservr';
+  - Why review? This table may expose sensitive or high-privilege information (e.g., running processes or user accounts).
+  - Implications: If not reviewed, you may risk leaking sensitive data, violating least privilege principles, or impacting system performance due to broad queries. Ensure queries are filtered and only return necessary data.
+[WARN] tests/osquery/Mac_Firewall_Settings/Mac_Firewall_Settings-Mac.osquery: Use of SELECT * is permitted in this project, but be aware it exposes all columns. This may include sensitive data, and queries may break if schemas change. Consider specifying only needed columns when possible.
+  - Query: SELECT * FROM alf;
+  - Why review? SELECT * exposes all columns, which may include sensitive or unnecessary data. It can also make queries fragile if table schemas change.
+  - Note: SELECT * is permitted in this project, but consider specifying only columns you need for clarity and safety.

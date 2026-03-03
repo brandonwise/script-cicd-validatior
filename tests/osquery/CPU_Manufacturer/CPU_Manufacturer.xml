@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>CPU Manufacturer</Name>
+	<Description><![CDATA[The manufacturer of the CPU.]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">CPU_Manufacturer.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

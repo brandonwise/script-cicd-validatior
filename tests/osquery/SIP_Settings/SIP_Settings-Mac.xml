@@ -1,0 +1,10 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>SIP Settings-Mac</Name>
+	<Description><![CDATA[Returns the SIP settings on Macs. If all components are enabled, you will see only one line "System Integrity Protection status: enabled." Otherwise, each component will be shown with its status.]]></Description>
+	<Version>1.0</Version>
+	<Pack /> 
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">SIP_Settings-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

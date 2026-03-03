@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>File Exists</Name>
+	<Description><![CDATA[A parameterized Sensor that checks to see if a file exists on a machine. If it does, it returns back the full path of the file. Will expand environment variables, and will expand %userprofile%/file or "~/file" to search all user home directories.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>File_Exists-Win.ps1</Powershell>
+			<Bash>File_Exists-Linux.sh</Bash>
+			<Zsh>File_Exists-Mac.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

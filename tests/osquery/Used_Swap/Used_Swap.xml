@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Used Swap
+	</Name>
+	<Description>
+		<![CDATA[Swap space in use in MB by the client machine.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Used_Swap.ps1</Powershell>
+				
+			<Bash>Used_Swap.sh</Bash>
+				
+			<Zsh>Used_Swap.zsh</Zsh>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

@@ -1,0 +1,1 @@
+select drive_letter, device_id,encryption_method,conversion_status,protection_status,lock_status from bitlocker_info;

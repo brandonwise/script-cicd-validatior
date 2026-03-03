@@ -1,0 +1,1 @@
+SELECT username FROM users WHERE uid >= 501 AND uid < 1000;

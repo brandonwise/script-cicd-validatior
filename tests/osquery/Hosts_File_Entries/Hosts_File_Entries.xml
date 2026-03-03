@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Hosts File Entries</Name>
+	<Description><![CDATA[Provides a list of hosts file entries for the local operating system.
+Example: myserver.com , 192.168.1.100]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Hosts_File_Entries.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

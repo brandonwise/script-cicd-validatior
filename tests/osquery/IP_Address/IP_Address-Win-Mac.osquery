@@ -1,0 +1,1 @@
+SELECT GROUP_CONCAT(address,'-') AS ip_addresses FROM interface_addresses;

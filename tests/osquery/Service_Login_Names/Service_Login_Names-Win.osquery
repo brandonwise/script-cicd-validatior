@@ -1,0 +1,10 @@
+SELECT
+			name, 
+			user_account 
+			FROM
+			services
+			WHERE
+			user_account IS NOT NULL
+			AND user_account NOT LIKE '%LocalSystem%' 
+			AND user_account NOT LIKE '%LocalService%' 
+			AND user_account NOT LIKE '%NetworkService%';

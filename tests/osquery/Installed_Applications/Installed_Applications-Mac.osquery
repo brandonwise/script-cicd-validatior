@@ -1,0 +1,3 @@
+SELECT name, bundle_short_version AS version, COUNT(*) AS installation_count 
+FROM apps 
+GROUP BY name, bundle_short_version;

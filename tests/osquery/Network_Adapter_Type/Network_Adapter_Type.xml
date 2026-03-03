@@ -1,0 +1,18 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Network Adapter Type
+	</Name>
+	<Description>
+		<![CDATA[Returns the names of the network connections which are active.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		
+                <OSQuery windows="true" linux="true" macOS="true">Network_Adapter_Type.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
+

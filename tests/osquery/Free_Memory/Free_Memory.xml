@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Free Memory</Name>
+	<Description><![CDATA[Indicates the free RAM available to the operating system. Example: 1024 MB]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Free_Memory.ps1</Powershell>
+			<Bash>Free_Memory.sh</Bash>
+			<Zsh>Free_Memory.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

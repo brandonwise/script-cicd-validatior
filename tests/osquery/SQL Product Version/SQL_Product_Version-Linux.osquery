@@ -1,0 +1,1 @@
+SELECT name,version FROM deb_packages WHERE name = 'mssql-server' UNION SELECT name,version FROM rpm_packages WHERE name = 'mssql-server';

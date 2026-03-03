@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Local Account Expiration Details</Name>
+	<Description><![CDATA[Returns local accounts and days until they expire. Accounts which have no expiration date return "TBD"
+Example:user.name|19]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Local_Account_Expiration_Details.ps1</Powershell>
+			<Bash>Local_Account_Expiration_Details.sh</Bash>
+			<Zsh>Local_Account_Expiration_Details.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

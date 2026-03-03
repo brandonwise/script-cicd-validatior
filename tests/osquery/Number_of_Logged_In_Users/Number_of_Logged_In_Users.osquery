@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS interactively_logged_in_users FROM logged_in_users;

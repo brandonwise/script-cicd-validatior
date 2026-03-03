@@ -1,0 +1,1 @@
+SELECT name, ROUND((user_time + system_time) * 100.0 / (SELECT SUM(user_time + system_time) FROM processes), 2) as cons FROM processes WHERE name = 'sqlservr';

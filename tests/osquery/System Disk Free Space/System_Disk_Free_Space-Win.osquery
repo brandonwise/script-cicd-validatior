@@ -1,0 +1,1 @@
+SELECT device_id AS drive_letter,free_space AS free_space_bytes,(free_space / 1024 / 1024 / 1024) AS free_space_gb FROM logical_drives WHERE device_id = 'C:';

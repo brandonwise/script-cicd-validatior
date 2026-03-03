@@ -1,0 +1,1 @@
+SELECT name, cmdline FROM processes WHERE name LIKE '%svchost%' OR name LIKE '%kblockd%' OR name LIKE '%sssd%' OR name LIKE '%backupd%';

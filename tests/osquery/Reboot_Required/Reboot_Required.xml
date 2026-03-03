@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Reboot Required</Name>
+	<Description><![CDATA["Returns data indicating that a reboot is required and, if so, for which reason.
+Example: Yes"]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Reboot_Required.ps1</Powershell>
+			<Bash>Reboot_Required.sh</Bash>
+			<Zsh>Reboot_Required.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
+ 

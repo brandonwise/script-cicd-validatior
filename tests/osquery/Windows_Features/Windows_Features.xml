@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Windows Features</Name>
+    <Description><![CDATA[Returns the currently installed and enabled Windows Features on a Windows 7 or later system.]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="false" macOS="false">Windows_Features.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

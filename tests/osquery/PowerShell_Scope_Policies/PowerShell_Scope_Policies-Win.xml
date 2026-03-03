@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="../../task.xsd">
+  <Name>PowerShell Scope Policies-Win</Name>
+<Description><![CDATA[The execution policies for each scope in the order of precedence as set by Set-ExecutionPolicy and Group
+    Policy settings.
+    64 LocalMachine RemoteSigned
+    32 LocalMachine RemoteSigned
+    64 Process Undefined
+    32 Process Undefined
+    64 CurrentUser Undefined
+    32 MachinePolicy Undefined
+    64 MachinePolicy Undefined
+    32 UserPolicy Undefined
+    32 CurrentUser Undefined
+    64 UserPolicy Undefined]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>PowerShell_Scope_Policies-Win.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

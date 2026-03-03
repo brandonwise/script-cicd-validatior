@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Used Memory</Name>
+	<Description><![CDATA[Memory in use in MB from client machine.
+Example: 6348 MB]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Used_Memory.ps1</Powershell>
+			<Bash>Used_Memory.sh</Bash>
+			<Zsh>Used_Memory.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

@@ -1,0 +1,1 @@
+select strftime('%Y-%m-%d %H:%M:%S', datetime(mtime, 'unixepoch')) file_modified_time from file WHERE path = 'C:\Windows\System32\notepad.exe' ;

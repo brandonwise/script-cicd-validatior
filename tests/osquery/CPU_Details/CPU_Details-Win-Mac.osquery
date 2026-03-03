@@ -1,0 +1,1 @@
+SELECT device_id, model,  number_of_cores, logical_processors, max_clock_speed FROM cpu_info;

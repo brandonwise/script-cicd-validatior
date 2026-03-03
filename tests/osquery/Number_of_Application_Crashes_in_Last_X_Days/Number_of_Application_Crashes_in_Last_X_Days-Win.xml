@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Number of Application Crashes in Last X Days
+	</Name>
+	<Description>
+		<![CDATA[Returns the number of application crashes that have occurred in the last number of days supplied to the sensor.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+<OSQuery windows="true" linux="false" macOS="false">Number_of_Application_Crashes_in_Last_X_Days.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

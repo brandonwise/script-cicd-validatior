@@ -1,0 +1,3 @@
+SELECT device_id, 
+       (size - free_space) * 100.0 / size AS used_percentage
+FROM logical_drives;

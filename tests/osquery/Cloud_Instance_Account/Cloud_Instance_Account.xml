@@ -1,0 +1,14 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Cloud Instance Account</Name>
+	<Description><![CDATA[It Return the virtual server resource provided by cloud service providers like AWS
+e.g.
+Hostname | account_info | cloud_provider
+WINDOWSSERVER16 | 761018846686 | AWS]]> </Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Cloud_Instance_Account.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

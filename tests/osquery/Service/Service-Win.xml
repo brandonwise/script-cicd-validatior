@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Service (Win)</Name>
+	<Description><![CDATA[Gets a list of all Services on the client machine.
+Example: Task Scheduler]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="false">Service.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

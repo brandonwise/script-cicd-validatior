@@ -1,0 +1,1 @@
+select period, ROUND(average,2) as average from load_average;

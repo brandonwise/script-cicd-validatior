@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Running Service Short Name</Name>
+	<Description><![CDATA[A list of the short names of all services currently in the running state.
+Example: defragsvc]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Running_Service_Short_Name.ps1</Powershell>
+			<Bash>Running_Service_Short_Name.sh</Bash>
+			<Zsh>Running_Service_Short_Name.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

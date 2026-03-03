@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Installed Java Runtimes (Mac)</Name>
+	<Description><![CDATA[Returns a list of all installed Java runtimes on the client machine.
+Example: Java(TM) 6 Update 20]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="false" macOS="true">Installed_Java_Runtimes-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
+ 

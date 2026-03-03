@@ -1,0 +1,1 @@
+select id as name from systemd_units where sub_state = 'dead';

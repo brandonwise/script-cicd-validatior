@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Logged_In_Users-Win-Mac</Name>
+    <Description><![CDATA["Provides a list of users currently logged in to the client machine. Includes Remote Desktop sessions on Windows.
+Example: Administrator"]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="false" macOS="true">Logged_In_Users-Win-Mac.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

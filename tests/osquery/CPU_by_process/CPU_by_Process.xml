@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>CPU by Process</Name>
+	<Description><![CDATA[A multi-column sensor that lists every running process and the amount of CPU usage they are taking up. Example: svchost | 15]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">CPU_by_Process.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

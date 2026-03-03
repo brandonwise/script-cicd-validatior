@@ -1,0 +1,1 @@
+select name from services where status = 'RUNNING';

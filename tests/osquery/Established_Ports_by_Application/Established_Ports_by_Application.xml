@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Established Ports by Application</Name>
+	<Description><![CDATA[Parameterized Sensor that shows which addresses the process is connecting to and over what local port. Example: 0.0.0.0:17500 Firefox.exe]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Established_Ports_by_Application.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

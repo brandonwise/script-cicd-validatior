@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Network IP Gateway</Name>
+	<Description><![CDATA[Returns the default gateway for all IP enabled network adapters.
+Example: 192.168.10.254]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="false">Network_IP_Gateway-Linux.sh</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

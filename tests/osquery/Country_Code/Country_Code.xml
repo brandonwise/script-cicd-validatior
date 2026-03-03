@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Country Code</Name>
+	<Description><![CDATA[Shows the currently specified country code used by the operating system.Example: US]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Country_Code-Win.ps1</Powershell>
+			<Bash>Country_Code-Linux.sh</Bash>
+			<Zsh>Country_Code-Mac.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

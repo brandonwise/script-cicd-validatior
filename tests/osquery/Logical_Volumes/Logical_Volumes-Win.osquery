@@ -1,0 +1,1 @@
+SELECT device_id AS volume_name FROM logical_drives;

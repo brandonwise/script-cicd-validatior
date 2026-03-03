@@ -1,0 +1,3 @@
+SELECT device_id, ROUND((size * 1.0)/1024/1024/1024,2) || ' GB' as total_size
+FROM logical_drives 
+WHERE device_id = 'C:';

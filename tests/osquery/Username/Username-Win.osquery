@@ -1,0 +1,7 @@
+SELECT 
+	  CASE 
+		WHEN COUNT(*) = 0 THEN 'no_user' 
+		ELSE user 
+	  END AS logged_in_user 
+	FROM logged_in_users 
+	WHERE type = 'active';

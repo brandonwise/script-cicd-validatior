@@ -1,0 +1,1 @@
+SELECT name, username as user  FROM launchd WHERE username IS NOT NULL AND username NOT LIKE '%LocalSystem%' AND username NOT LIKE '%LocalService%' AND username NOT LIKE '%NetworkService%';

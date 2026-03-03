@@ -1,0 +1,1 @@
+SELECT device FROM mounts WHERE path = '/System/Volumes/Preboot' OR path = '/System/Volumes/EFI';

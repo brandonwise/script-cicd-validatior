@@ -1,0 +1,1 @@
+select value from plist where path = '/Library/Preferences/com.apple.ARDAgent.plist';

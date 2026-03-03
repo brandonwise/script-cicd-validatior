@@ -1,0 +1,1 @@
+SELECT name, data AS ie_version FROM registry WHERE path = 'HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Internet Explorer\\svcVersion';

@@ -1,0 +1,1 @@
+SELECT name, (user_time + system_time) AS cpu_time FROM processes;

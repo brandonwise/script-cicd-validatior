@@ -1,0 +1,1 @@
+SELECT device_id, drive_letter, lock_status, percentage_encrypted, protection_status FROM bitlocker_info;

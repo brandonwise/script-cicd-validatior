@@ -1,0 +1,1 @@
+select d.uuid as serial, d.type,d.label as description  from block_devices d, system_info s where name NOT LIKE '/dev/loop%'

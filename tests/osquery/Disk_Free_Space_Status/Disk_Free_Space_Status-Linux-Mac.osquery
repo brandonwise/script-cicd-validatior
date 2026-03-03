@@ -1,0 +1,1 @@
+SELECT path AS partition, CONCAT(ROUND(((blocks_free * 100.0) / blocks), 2), '%') AS free_percentage, CONCAT(ROUND((blocks_free * blocks_size) / 1024 / 1024 / 1024, 2), ' GB') AS free_space_gb FROM mounts WHERE path IS NOT NULL AND blocks > 0 AND device NOT LIKE '/dev/loop%';

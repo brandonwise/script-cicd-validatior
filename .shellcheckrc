@@ -1,0 +1,3 @@
+# .shellcheckrc
+# Example: Disable specific ShellCheck rules if needed
+disable=SC2034

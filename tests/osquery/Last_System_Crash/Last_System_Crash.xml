@@ -1,0 +1,27 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Last System Crash-Mac
+	</Name>
+	<Description>
+		<![CDATA[
+		Returns the date of the last system crash that occurred.
+		Example: 8/2/2012
+		]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Last _System_Crash-Win.ps1</Powershell>
+				
+			<Bash>Last _System_Crash-Linux.sh</Bash>
+				
+			<Zsh>Last _System_Crash-Mac.zsh</Zsh>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

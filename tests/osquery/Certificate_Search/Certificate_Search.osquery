@@ -1,0 +1,1 @@
+SELECT issuer,sha1 FROM certificates WHERE issuer LIKE '%Microsoft%';

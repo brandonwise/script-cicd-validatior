@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>High Memory Consumption</Name>
+	<Description><![CDATA[Indicates whether the machine is above an acceptable threshold for memory utilization.
+Example: Under threshold. Current utilization: 24.26%]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>High_Memory_Consumption-Win.ps1</Powershell>
+			<Bash>High_Memory_Consumption-Linux.sh</Bash>
+			<Zsh>High_Memory_Consumption-Mac.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

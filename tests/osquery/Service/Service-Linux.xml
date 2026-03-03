@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Service (Linux)</Name>
+	<Description><![CDATA[Will output "Windows Server" or "Windows Workstation" depending on the OS type.
+Example: Windows Server]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			
+			<Bash>Service.sh</Bash>
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

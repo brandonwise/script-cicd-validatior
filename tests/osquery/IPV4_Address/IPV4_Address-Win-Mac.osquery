@@ -1,0 +1,1 @@
+SELECT address FROM interface_addresses WHERE address LIKE '%.%.%.%' AND address NOT LIKE 'fe80%' AND address NOT LIKE '::%' AND address != '127.0.0.1';

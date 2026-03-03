@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>plist value-Mac</Name>
+    <Description><![CDATA[Displays plist values on Mac OS. Can read binary or XML formatted files.]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="false" linux="false" macOS="true">plist_value-Mac.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Certificate Search</Name>
+	<Description><![CDATA[Enables searching for installed certificates. You can search by issuer name or SHA1 hash. The default is to return all installed certificates.
+Example : 
+issuer | sha1   US, Microsoft Corporation, Microsoft Identity Verification Root Certificate Authority 202 | F40042E2E5F7E8EF8189FED15519AECE42C3BFA2]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="true">Certificate_Search.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

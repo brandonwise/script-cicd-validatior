@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Computer Serial Number</Name>
+	<Description><![CDATA[The Computer serial number is Representing the Hardware Serial which is provided by the computer manufacturer.
+Example: 
+hardware_serial = Apples-MacBook-15-Pro.local = FP619VM2W0]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Computer_Serial_Number.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

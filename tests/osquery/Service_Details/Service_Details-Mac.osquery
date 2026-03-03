@@ -1,0 +1,7 @@
+SELECT 
+	  label AS service_name, 
+	  program_arguments AS display_name, 
+	  (CASE WHEN EXISTS (SELECT 1 FROM processes WHERE processes.name = label) THEN 'running' ELSE 'stopped' END) AS running_status, 
+	  (CASE WHEN run_at_load = 1 THEN 'auto' ELSE 'manual' END) AS startup_mode 
+	FROM 
+	  launchd;

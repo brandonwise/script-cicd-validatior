@@ -1,0 +1,1 @@
+Select device_id, CASE WHEN (logical_processors > number_of_cores) THEN 'Yes' ELSE 'No' END as hyper_threading_enabled from cpu_info;

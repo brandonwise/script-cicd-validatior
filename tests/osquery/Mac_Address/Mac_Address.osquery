@@ -1,0 +1,1 @@
+SELECT DISTINCT id.mac FROM interface_details id JOIN interface_addresses ia ON id.interface = ia.interface WHERE ia.address != '' AND id.mac IS NOT NULL;

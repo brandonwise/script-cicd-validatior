@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Check Powershell Language mode
+	</Name>
+	<Description>
+		Check Powershell Language mode
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Check_Powershell Language mode.ps1</Powershell>
+				
+			<Bash linux="true" macOS="false">Check Powershell Language mode.sh</Bash>
+				
+			<Bash linux="false" macOS="true">Check Powershell Language mode.zsh</Bash>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

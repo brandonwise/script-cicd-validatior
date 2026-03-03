@@ -1,0 +1,11 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Number of Processors</Name>
+	<Description><![CDATA[Returns the number of physical processors on a system. This may differ from the number of cores or number of logical processors. Example:1]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Number_of_Processors.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

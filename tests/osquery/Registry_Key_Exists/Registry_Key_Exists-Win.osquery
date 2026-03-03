@@ -1,0 +1,9 @@
+SELECT 
+    CASE 
+        WHEN COUNT(*) > 0 THEN 'true' 
+        ELSE 'false' 
+    END AS key_exists
+FROM 
+    registry 
+WHERE 
+    key LIKE 'HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\App Management';

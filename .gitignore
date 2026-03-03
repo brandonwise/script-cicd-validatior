@@ -1,0 +1,39 @@
+# Standard Python, macOS, and development artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv
+venv/
+ENV/
+.env.*
+*.env
+*.log
+.DS_Store
+# VS Code
+.vscode/
+# macOS system files
+.AppleDouble
+.LSOverride
+# Test/coverage artifacts
+.coverage
+.cache
+.nox
+.mypy_cache/
+.pytest_cache/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+# CI/CD artifacts
+*.coverage
+*.tox/
+# Node
+node_modules/

@@ -1,0 +1,1 @@
+SELECT name AS volume_name FROM block_devices;

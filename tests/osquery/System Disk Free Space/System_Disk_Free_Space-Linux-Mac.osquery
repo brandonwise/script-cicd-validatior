@@ -1,0 +1,2 @@
+SELECT path AS mount_point,blocks_available * blocks_size AS free_space_bytes,(blocks_available * blocks_size) / 1024 / 1024 / 1024 AS free_space_gb FROM mounts WHERE 
+path = '/';

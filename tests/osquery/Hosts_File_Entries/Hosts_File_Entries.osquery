@@ -1,0 +1,1 @@
+select hostnames, address from etc_hosts;

@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>CPU Details (Win-Mac)</Name>
+	<Description><![CDATA[A multi-column sensor that provides CPU details: system type, CPU description, speed, # of processors, # of cores, and # of logical processors.
+Example: Hostname | device_id | model | number_of_cores | logical_processors | max_clock_speed]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="false" macOS="true">CPU_Details.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

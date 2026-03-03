@@ -1,0 +1,1 @@
+Write-Output ((Get-ItemProperty -Path 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').ReleaseId)

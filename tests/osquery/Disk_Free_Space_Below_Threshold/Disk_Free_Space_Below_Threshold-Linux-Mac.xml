@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Disk Free Space Below Threshold-Linux-Mac</Name>
+	<Description><![CDATA[If a drive has less free space than the configured threshold, the drive and remaining free space is returned. The threshold defaults to 2048 MB and can be altered by replacing 2048 with another number.
+Example: C: 1 GB]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false"
+			linux="true"
+			macOS="true">Disk_Free_Space_Below_Threshold-Linux-Mac.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript
+		type="query" />
+</Task>

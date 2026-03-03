@@ -1,0 +1,1 @@
+SELECT name, major, minor, platform FROM os_version;

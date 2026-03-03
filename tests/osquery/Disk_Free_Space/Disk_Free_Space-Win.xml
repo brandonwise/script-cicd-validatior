@@ -1,0 +1,30 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>
+        Disk Free Space
+    </Name>
+    <Description>
+        <![CDATA[The amount of free disk space per drive.
+Example: 
+Win 22 =  C: 40 GB
+RHEL8 =
+/dev/nvme0n1p3 | 9.7G /dev/nvme0n1p2 | 194M
+Mac = 
+Apples-MacBook-14-Pro.local
+/dev/disk3s3s1 | 414Gi /dev/disk3s6 | 414Gi /dev/disk3s4 | 414Gi /dev/disk3s2 | 414Gi.]]>
+    </Description>
+    <Version>
+        1.0
+    </Version>
+    <Pack />
+    <F4ITScript type="query">
+        <Script>
+            <Powershell>Disk_Free_Space.ps1</Powershell>
+               
+            <Bash>Disk_Free_Space.sh</Bash>
+                           
+            <Zsh>Disk_Free_Space.zsh</Zsh>
+                           
+        </Script>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>

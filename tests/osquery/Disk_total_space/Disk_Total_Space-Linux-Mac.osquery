@@ -1,0 +1,1 @@
+select device, blocks * blocks_size as size from mounts where blocks <>0;

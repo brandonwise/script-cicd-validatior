@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		RPM Database Locks
+	</Name>
+	<Description>
+		<![CDATA[Returns the count of RPM database lock files under the /var/lib/rpm directory.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="false">RPM_Database_Locks.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

@@ -1,0 +1,1 @@
+SELECT processes.name AS exe_name, listening_ports.port AS port FROM processes JOIN listening_ports ON processes.pid = listening_ports.pid;

@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Windows Automatic Update Status-Win
+	</Name>
+	<Description>
+		<![CDATA[Determines if Automatic Updates are enabled or not and returns the result]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Windows_Automatic_Update_Status.ps1</Powershell>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

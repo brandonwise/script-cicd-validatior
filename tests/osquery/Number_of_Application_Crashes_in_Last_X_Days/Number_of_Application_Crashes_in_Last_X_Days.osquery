@@ -1,0 +1,3 @@
+
+SELECT COUNT(*) AS crash_count FROM windows_crashes WHERE datetime > datetime('now', '-7 days');
+			

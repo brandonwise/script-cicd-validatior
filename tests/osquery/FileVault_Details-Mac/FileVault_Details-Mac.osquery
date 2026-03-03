@@ -1,0 +1,6 @@
+SELECT 
+  encrypted AS 'if_available',
+  encryption_status AS 'Fully_Secure',
+  filevault_status AS 'Status'
+FROM 
+  disk_encryption;

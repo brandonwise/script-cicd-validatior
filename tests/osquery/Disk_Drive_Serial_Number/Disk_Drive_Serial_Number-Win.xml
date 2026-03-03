@@ -1,0 +1,13 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../task.xsd">
+    <Name>Disk Drive Serial Number+Disk Drives (Win)</Name>
+    <Description><![CDATA[
+It returns the value of Multi-column sensor that returns Disk drive name and serial number as well as Descriptions of any installed disk drives, including external or USB drives. Example : Hostname | serial | type | description]]></Description>
+    <Version>1.0</Version>
+    <Pack />
+    <F4ITScript type="query">
+        <OSQuery windows="true" linux="false" macOS="false">Disk_Drive_Serial_Number-Win.osquery</OSQuery>
+    </F4ITScript>
+    <SourceScript type="query" />
+</Task>
+ 

@@ -1,0 +1,18 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Cloud_Instance_Type-Linux
+	</Name>
+	<Description>
+		<![CDATA[Returns the cloud provider designated resource type associated with the instance on AWS, Azure, or GCP.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Bash>Cloud_Instance_Type-Linux.sh</Bash>	
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

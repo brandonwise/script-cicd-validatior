@@ -1,0 +1,1 @@
+SELECT COUNT(processes.pid) AS number_of_pids FROM processes JOIN docker_containers ON processes.pid = docker_containers.pid WHERE docker_containers.state = 'running';

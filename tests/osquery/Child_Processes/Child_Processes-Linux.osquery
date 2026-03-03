@@ -1,0 +1,1 @@
+SELECT p.name, p.pid FROM processes AS p JOIN processes AS parent ON p.parent = parent.pid WHERE parent.name IN ('sshd', 'apache2', 'nginx');

@@ -1,0 +1,1 @@
+SELECT startup_items.name, hash.md5, hash.sha256 FROM startup_items JOIN hash ON startup_items.path = hash.path WHERE hash.path IS NOT NULL;

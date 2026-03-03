@@ -1,0 +1,2 @@
+SELECT name, action, path, enabled, hidden, state, last_run_message, last_run_code
+FROM scheduled_tasks;

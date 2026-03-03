@@ -1,0 +1,1 @@
+SELECT p.name AS process_name,pos.remote_address AS ip_address, pos.remote_port AS port FROM process_open_sockets AS pos JOIN processes AS p ON pos.pid = p.pid WHERE pos.state = 'ESTABLISHED' LIMIT 5;

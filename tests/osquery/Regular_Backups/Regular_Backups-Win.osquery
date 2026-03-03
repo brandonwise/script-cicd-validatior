@@ -1,0 +1,11 @@
+SELECT 
+   CASE 
+       WHEN s.name IS NULL THEN 'NOT Installed'
+       WHEN s.status != 'RUNNING' THEN 'Service Stopped'
+       ELSE 'Service Running'
+    END AS health_status
+FROM 
+     (SELECT * FROM services WHERE name = 'wbengine') AS s
+LEFT JOIN 
+     (SELECT * FROM processes WHERE name = 'wbengine') AS p
+ON s.pid = p.pid;

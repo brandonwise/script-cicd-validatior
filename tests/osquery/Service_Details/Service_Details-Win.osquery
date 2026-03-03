@@ -1,0 +1,7 @@
+SELECT 
+	  name, 
+	  display_name, 
+	  status, 
+	  start_type 
+	FROM 
+	  services;

@@ -1,0 +1,1 @@
+SELECT CASE WHEN days > 30 THEN 'More than 30 days' ELSE 'Less than 30 days' END AS uptime_status FROM uptime;

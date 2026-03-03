@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Listen Ports
+	</Name>
+	<Description>
+		<![CDATA[Returns information network-aware processes and the ports they have bound to.
+Example: googletalkplugin.exe Google Talk Plugin :60042]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="false" linux="true" macOS="false">
+			Listen_Ports-Linux.sh
+		</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

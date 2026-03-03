@@ -1,0 +1,1 @@
+SELECT p.pid AS parent_pid, p.name AS parent_name,c.pid AS child_pid, c.name AS child_name FROM processes p, processes c WHERE p.pid = c.parent and LOWER(p.name) like '%edge%' order by p.pid;

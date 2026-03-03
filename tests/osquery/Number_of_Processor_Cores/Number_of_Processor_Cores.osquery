@@ -1,0 +1,1 @@
+SELECT SUM(number_of_cores) AS total_cores FROM cpu_info;

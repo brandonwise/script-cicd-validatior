@@ -1,0 +1,1 @@
+Select assessments_enabled from gatekeeper where assessments_enabled = '1';

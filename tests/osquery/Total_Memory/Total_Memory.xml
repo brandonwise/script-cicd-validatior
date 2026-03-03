@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Total Memory</Name>
+	<Description><![CDATA[The total physical memory installed in the client machine in MB.
+Example: 8000 MB]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Total_Memory.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

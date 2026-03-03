@@ -1,0 +1,1 @@
+SELECT name AS 'Drive', vendor AS 'Manufacturer', model AS 'Model', (size * block_size) / (1024 * 1024) AS 'Capacity (MB)', uuid AS 'Serial Number', type AS 'Type' FROM block_devices WHERE parent = '';

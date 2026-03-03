@@ -1,0 +1,1 @@
+SELECT name, type, data FROM registry WHERE key LIKE 'HKEY_USERS\%\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce';

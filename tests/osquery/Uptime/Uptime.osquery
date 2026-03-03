@@ -1,0 +1,1 @@
+SELECT ROUND(total_seconds / 86400, 1) AS days_since_reboot FROM uptime;

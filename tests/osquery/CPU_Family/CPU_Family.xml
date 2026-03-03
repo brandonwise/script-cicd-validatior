@@ -1,0 +1,20 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		CPU Family
+	</Name>
+	<Description>
+		<![CDATA[The family of the processor or CPU (Windows provides a family ID).
+		Example: Xeon, Family 198]]>
+	</Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+		<Powershell>CPU_Family.ps1</Powershell>
+		<Bash>CPU_Family.sh</Bash>
+		<Zsh>CPU_Family.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

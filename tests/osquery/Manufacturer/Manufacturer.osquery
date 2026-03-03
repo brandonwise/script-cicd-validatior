@@ -1,0 +1,1 @@
+SELECT hardware_vendor FROM system_info;

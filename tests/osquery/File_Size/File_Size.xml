@@ -1,0 +1,15 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>File Size</Name>
+	<Description><![CDATA[Returns the size of the file specified by the parameter.]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			
+			<Bash>File_Size.sh</Bash>
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

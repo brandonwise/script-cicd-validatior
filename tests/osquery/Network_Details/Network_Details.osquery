@@ -1,0 +1,1 @@
+SELECT id.interface,id.mac,id.type,id.mtu,id.metric,ia.address,ia.mask AS subnet_mask,ia.broadcast FROM interface_details AS id LEFT JOIN interface_addresses AS ia ON id.interface = ia.interface;

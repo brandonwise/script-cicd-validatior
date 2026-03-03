@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Free Swap</Name>
+	<Description><![CDATA[Indicates the free swap space available to the operating system.
+Example: 640MB]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Free_Swap.ps1</Powershell>
+			<Bash>Free_Swap.sh</Bash>
+			<Zsh>Free_Swap.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

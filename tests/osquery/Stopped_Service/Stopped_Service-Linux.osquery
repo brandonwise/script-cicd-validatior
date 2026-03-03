@@ -1,0 +1,1 @@
+SELECT id AS service_name FROM systemd_units WHERE active_state = 'inactive';

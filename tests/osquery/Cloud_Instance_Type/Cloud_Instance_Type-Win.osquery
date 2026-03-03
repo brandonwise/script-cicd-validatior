@@ -1,0 +1,1 @@
+SELECT instance_type from (SELECT instance_type FROM ec2_instance_metadata UNION SELECT vm_size as instance_type FROM azure_instance_metadata) tmp where trim(tmp.instance_type) !='';

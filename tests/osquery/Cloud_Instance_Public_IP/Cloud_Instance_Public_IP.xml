@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Cloud Instance Public IP
+	</Name>
+	<Description>
+		<![CDATA[Returns public IP information for the instance in AWS, Azure, or GCP.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Cloud_Instance_Public_IP.ps1</Powershell>
+				
+			<Bash>Cloud_Instance_Public_IP.sh</Bash>
+				
+			
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

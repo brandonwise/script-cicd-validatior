@@ -1,0 +1,1 @@
+SELECT availability_zone FROM ec2_instance_metadata UNION ALL SELECT zone FROM azure_instance_metadata;

@@ -1,0 +1,9 @@
+SELECT 
+  name AS device,
+  hardware_model AS model,
+  serial,
+  manufacturer AS vendor,
+  type AS interface,
+  disk_size AS size
+FROM 
+  disk_info;

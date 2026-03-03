@@ -1,0 +1,24 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Environment Variables
+	</Name>
+	<Description>
+		<![CDATA[Retrieves environment variables.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Environment_Variables.ps1</Powershell>
+				
+			<Bash>Environment_Variables.sh</Bash>
+				
+			<Zsh>Environment_Variables.zsh</Zsh>
+				
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

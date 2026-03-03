@@ -1,0 +1,18 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		AutoRun Files
+	</Name>
+	<Description>
+		<![CDATA[Returns a subset of the AutoRuns data, specifically the name of each AutoRun file and the cryptographic hash of the file (e.g. MD5, SHA256). Note: This sensor uses cached data; this cached data can be regenerated with the "Incident Respose - Gather Autorun Details" package.]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		
+                <OSQuery windows="true" linux="true" macOS="true">AutoRun_Files.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
+

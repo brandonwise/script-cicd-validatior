@@ -1,0 +1,23 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Maximum Process Memory Size
+	</Name>
+	<Description>
+		<![CDATA[
+		Returns the maximum amount of memory, in Kilobytes, that a process can use. This may be free physical RAM and virtual RAM combined, or may be an arbitrary upper ceiling.
+		Example: 2097024
+		]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Maximum_Process_Memory_Size.ps1</Powershell>
+			<Bash>Maximum_Process_Memory_Size.sh</Bash>
+			<Zsh>Maximum_Process_Memory_Size.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

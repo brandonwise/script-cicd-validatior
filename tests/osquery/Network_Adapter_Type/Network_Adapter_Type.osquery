@@ -1,0 +1,1 @@
+SELECT interface_details.type AS interface_type, CASE WHEN type = 6 THEN 'Ethernet' WHEN type = 8 THEN 'Wi-Fi' WHEN type = 24 THEN 'Unknown' ELSE 'Other' END AS type_reference_name FROM interface_details;

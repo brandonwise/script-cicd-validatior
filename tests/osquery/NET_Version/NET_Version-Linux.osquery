@@ -1,0 +1,1 @@
+SELECT MAX(version) AS highest_version FROM (SELECT version FROM rpm_packages WHERE name LIKE '%Microsoft .NET%' OR name LIKE '.NET%' OR name LIKE 'dotnet%' UNION ALL SELECT version FROM deb_packages WHERE name LIKE 'dotnet%' OR name LIKE '.NET%' OR name LIKE '%Microsoft .NET%') AS combined_packages;

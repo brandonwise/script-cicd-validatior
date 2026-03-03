@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Memory Consumption</Name>
+	<Description><![CDATA[Returns the percentage of used (committed) memory on a system.]]>
+	</Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Memory_Consumption.ps1</Powershell>
+			<Bash>Memory_Consumption.sh</Bash>
+			<Zsh>Memory_Consumption.zsh</Zsh>
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

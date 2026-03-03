@@ -1,0 +1,1 @@
+SELECT CASE WHEN SUM(size) >= 1073741824 THEN (CAST(SUM(size) / 1073741824 AS INT)) || ' GB' WHEN SUM(size) >= 1048576 THEN (CAST(SUM(size) / 1048576 AS INT)) || ' MB' WHEN SUM(size) >= 1024 THEN (CAST(SUM(size) / 1024 AS INT)) || ' KB' ELSE (SUM(size)) || ' B' END AS folder_size FROM file WHERE path LIKE '/etc/%';

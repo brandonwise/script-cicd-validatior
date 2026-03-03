@@ -1,0 +1,7 @@
+SELECT CASE
+           WHEN data = '1' THEN 'Enabled'
+           WHEN data = '0' THEN 'Disabled'
+           ELSE 'Unknown'
+       END AS uac_status
+FROM registry
+WHERE path = 'HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System\EnableLUA';

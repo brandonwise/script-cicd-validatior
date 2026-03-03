@@ -1,0 +1,19 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Command Line with Hash Match
+	</Name>
+	<Description>
+		<![CDATA[Retrieves the following information for any running process matching the specified hash: process, command line arguments of the process, and the module used by the process.
+		Example: "explorer.exe|C:\Windows\system32\WINTRUST.dll|C:\Windows\Explorer.EXE "]]>
+	</Description>
+	<Version>
+		1.0
+	</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>				
+			<Bash>Command_Line_with_Hash_Match-Linux.sh</Bash>			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

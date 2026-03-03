@@ -1,0 +1,16 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Total Swap</Name>
+	<Description><![CDATA[Total swap space configured by client machine.]]></Description>
+	<Version>1.0</Version>
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			<Powershell>Total_Swap.ps1</Powershell>
+			<Bash>Total_Swap.sh</Bash>
+			<Zsh>Total_Swap.zsh</Zsh>
+		</Script>
+
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

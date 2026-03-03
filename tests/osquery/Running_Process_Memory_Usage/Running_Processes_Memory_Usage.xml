@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>
+		Running Processes Memory Usage
+	</Name>
+	<Description>
+		<![CDATA[Returns all running processes along with the memory each process uses. This is the process's working set.
+		Example: lsass.exe|23 MB]]>
+	</Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Running_Process_Memory_Usage.osquery
+		</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

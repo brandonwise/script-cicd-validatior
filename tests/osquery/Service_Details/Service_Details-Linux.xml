@@ -1,0 +1,17 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Service Details (Linux)</Name>
+	<Description><![CDATA[Details about all installed services on the client machine,
+		including name, display name, running status, and startup mode.
+		Example: MDM | Machine Debug Manager | Running | Auto]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<Script>
+			
+			<Bash>Service_Details.sh</Bash>
+			
+		</Script>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>

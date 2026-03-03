@@ -1,0 +1,12 @@
+<Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="../../task.xsd">
+	<Name>Number of Processor Cores</Name>
+	<Description><![CDATA[Returns the number of processor cores in all installed processors. Not supported on all OS patch levels.
+Example:2.]]></Description>
+	<Version />
+	<Pack />
+	<F4ITScript type="query">
+		<OSQuery windows="true" linux="true" macOS="true">Number_of_Processor_Cores.osquery</OSQuery>
+	</F4ITScript>
+	<SourceScript type="query" />
+</Task>
